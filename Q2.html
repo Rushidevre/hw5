@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background:linear-gradient(90deg,azure,lightsteelblue,lightcyan,lightblue,lightseagreen);
+            background-size: 110% 230%;
+            animation: gradient 5s ease-in-out infinite;
+        }
+        @keyframes gradient {
+            0%,100%s{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100% 50%;
+            }
+            
+        }   
+        div{
+            margin-top: 100px;
+            margin-left: 18%;
+            padding: 30px;
+            border: 2px solid black;
+            width: 60%;
+            text-align: center;
+            border-radius: 30px;
+            box-shadow: 40px 40px 80px black;
+        }
+        h1{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            text-decoration: underline solid black ;
+
+        }
+        form{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: medium;
+        }
+        input,button
+            {padding: 10px;
+            width: 50%;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+        label{
+            text-transform: uppercase;
+        }
+        button{
+            background-color: lightblue;
+            
+        }
+        button:hover{
+            background-color: teal;
+            font-weight: bold;
+            transition: transform 3s ease-in-out;
+            transform: rotateY(360deg);
+            cursor: pointer;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Registration Form</h1>
+    <form action="Q1.html">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password"><br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"><br><br>
+        <label for="course">Course:</label>
+        <input type="text" id="course" name="course"><br><br>
+        <button type="submit">Register</button>
+    </form>
+    </div>
+</body>
+</html>

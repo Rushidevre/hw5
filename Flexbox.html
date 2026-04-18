@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        height: 80px;
+        width: 80px;
+        margin: 20px;
+      }
+      .container1 {
+        display: flex;
+        flex-direction: row;
+      }
+
+      .container2 {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .container3 {
+        display: flex;
+        flex-direction: row-reverse;
+      }
+
+      .container4 {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+
+      .container5 {
+        display: flex;
+        justify-content: flex-start;
+      }
+
+      .container6 {
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      .container7 {
+        display: flex;
+        justify-content: center;
+      }
+
+      .container8 {
+        display: flex;
+        justify-content: space-around;
+      }
+
+      .container9 {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .container10 {
+        display: flex;
+        justify-content: space-evenly;
+      }
+
+      .container11 {
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .container12 {
+        display: flex;
+        align-items: center;
+      }
+
+      .container13 {
+        display: flex;
+        align-items: flex-end;
+      }
+
+      .box1 {
+        width: 100px;
+      }
+      .container14 {
+        display: flex;
+        height: 200px;
+        align-items: stretch;
+      }
+
+      .container15 {
+        display: flex;
+        flex-wrap: nowrap;
+      }
+
+      .container16 {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .container17 {
+        display: flex;
+        flex-wrap:wrap-reverse;
+      }
+
+      .container18 {
+        display: flex;
+      }
+
+      .container19 {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Flex Direction row</h3>
+    <div class="container1" style="background-color: azure">
+     <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Flex Direction column</h3>
+    <div class="container2" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Flex Direction row reverse</h3>
+    <div class="container3" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Flex Direction column reverse</h3>
+    <div class="container4" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex start</h3>
+    <div class="container5" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex end</h3>
+    <div class="container6" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex center</h3>
+    <div class="container7" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex center</h3>
+    <div class="container8" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex center</h3>
+    <div class="container9" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Justify content flex center</h3>
+    <div class="container10" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Align items flex start</h3>
+    <div class="container11" style="background-color: azure; height: 300px">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Align items center</h3>
+    <div class="container12" style="background-color: azure; height: 300px">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Align items flex end</h3>
+    <div class="container13" style="background-color: azure; height: 300px">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Align items stretch</h3>
+    <div class="container14" style="background-color: azure">
+      <div style="background-color: teal" class="box1">box1</div>
+      <div style="background-color: pink" class="box1">box2</div>
+      <div style="background-color: lightyellow" class="box1">box3</div>
+    </div>
+
+    <h3>flex wrap nowrap</h3>
+    <div class="container15" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>flex wrap wrap</h3>
+    <div class="container16" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>flex wrap wrap-reserve</h3>
+    <div class="container17" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink" class="box">box2</div>
+      <div style="background-color: lightyellow" class="box">box3</div>
+    </div>
+
+    <h3>Order</h3>
+    <div class="container18" style="background-color: azure">
+      <div style="background-color: teal ; order:2" class="box">box1</div>
+      <div style="background-color: pink;order:1" class="box">box2</div>
+      <div style="background-color: lightyellow;order:3" class="box">box3</div>
+    </div>
+
+    <h3>Grow</h3>
+    <div class="container19" style="background-color: azure">
+      <div style="background-color: teal" class="box">box1</div>
+      <div style="background-color: pink; flex-grow: 1;" class="box">box2</div>
+      <div style="background-color: lightyellow;flex-grow: 1" class="box">box3</div>
+    </div>
+  </body>
+</html>

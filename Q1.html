@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        body{
+            background: linear-gradient(135deg,
+            blue,skyblue,cyan,turquoise,teal);
+            background-size: 200% 200%;
+            animation: gradient 4s ease  infinite ;}
+            @keyframes gradient{
+                0%,100%{
+                    background-position:0% 50%;
+                }
+                50%{
+                    background-position:100%
+                }
+            }
+        
+        .container{
+            margin-top: 5%;
+            padding: 50px;
+            
+            
+        }
+        table{
+            padding: 40px;
+            width: 100%;
+            border: 3px black solid;
+            border-collapse: collapse;
+            
+            box-shadow: 40px 40px 150px black;
+        }
+        th,td{
+            padding: 10px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: larger;
+            border: 2px black solid;
+        }
+        th{
+            text-decoration:underline solid black;
+            font-weight: bold;
+        }
+        th:hover{
+            transition:transform 3s ease ;
+            transform: scale(1.5);
+        }
+        td:nth-child(even){
+            border-radius: 20px;
+            
+        }
+        tr:nth-child(even){
+            background-color: bisque;
+        }
+        tr:nth-child(odd){
+            background-color: aliceblue;
+        }        
+        td:hover{
+            transition:transform 3s ease ;
+            /* transform: rotateY(180deg); */
+            /* transform: translate(20px,10px); */
+            transform: perspective(150px) rotateY(180deg);
+        }
+        td::before{
+            content:'😁';
+        }
+        th::after{
+            content:'😎';
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <table>
+            <thead>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Grade</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                   <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Tom</td>
+                    <td>19</td>
+                    <td>Physics</td>
+                    <td>B</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
